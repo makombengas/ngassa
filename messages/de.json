@@ -1,0 +1,416 @@
+{"Nav":{
+    "navArray":[
+  {
+    "id": 1,
+    "title": "Startseite",
+    "url": "#home"
+  },
+  {
+    "id": 2,
+    "title": "Über mich",
+    "url": "#about-me"
+  },
+
+  {
+    "id": 3,
+    "title": "Lebenslauf",
+    "url": "#resume"
+  },
+  {
+    "id": 4,
+    "title": "Projekte",
+    "url": "#projects"
+  },
+  {
+    "id": 5,
+    "title": "Fähigkeiten",
+    "url": "#skills"
+  },
+  {
+    "id": 6,
+    "title": "Kontakt",
+    "url": "#contact"
+  }
+]
+},
+"Lang": {
+      "title": "Sprache",
+      "lang": [
+        {
+          "id": 0,
+          "lang": "en",
+          "img": "/images/flags/gb.svg",
+          "text": "English"
+      },
+      {
+          "id": 1,
+          "lang": "fr",
+         "img": "/images/flags/fr.svg",
+          "text": "Französisch"
+      },
+      {
+          "id": 2,
+          "lang": "de",
+          "img": "/images/flags/de.svg",
+          "text": "Deutsch"
+      }
+      ]
+    },
+    "typewriter": {
+  "btn": "Lebenslauf herunterladen",
+     "url": "/resume/resume_german.pdf",
+  "words": [
+    "Frontend-Entwickler",
+    "Webdesigner",
+    "Videoeditor"
+  ]
+},
+"about_content":{
+  "title": "Über mich",
+  "subtitle": "Professionelle Problemlösungen für digitale Produkte",
+  "description": "Ich bin ein Frontend-Entwickler mit dem Fokus auf die Erstellung ansprechender und benutzerfreundlicher Webanwendungen. Mit fundierten Kenntnissen in HTML, CSS und JavaScript habe ich nachweislich die Fähigkeit, dynamische und interaktive Benutzeroberflächen zu entwickeln.",
+  "iconOne": "/images/about/adobe_creative.svg",
+  "iconTwo": "/images/about/javascript.svg",
+  "iconOne_text": "Erfahrung im Design",
+  "iconTwo_text": "Frontend-Entwickler"
+},
+"About_contact":{
+    "about_contact":[
+  {
+    "id": 1,
+    "title": "E-Mail senden",
+    "subtitle": "berlioz2001@yahoo.fr",
+    "image": "/images/about/email.svg",
+    "url": "mailto:berlioz2001@yahoo.fr"
+  },
+  {
+    "id": 2,
+    "title": "Anruf tätigen",
+    "subtitle": "017621847169",
+    "image": "/images/about/phone.svg",
+    "url": "tel:017621847169"
+  }
+]
+
+  },
+  "aboutSkills":{
+      "AboutMe_skillsData":[
+  {
+    "id": 1,
+    "title": "Markenbildung und Design"
+  },
+  {
+    "id": 2,
+    "title": "Digitales Marketing"
+  },
+  {
+    "id": 3,
+    "title": "Webentwicklung"
+  },
+  {
+    "id": 4,
+    "title": "Produktdesign"
+  }
+]
+    },
+
+    "resume":{
+      "title": "Lebenslauf",
+      "subtitle": "Fähigkeiten, Erfahrungen und wichtigste Erfolge auf einen Blick.",
+           "timeline": [
+      {
+        "id": 0,
+        "period": "2024 – Heute",
+        "title": "Web-Entwickler",
+        "details": [
+          "Full-Stack Entwicklung (React, Next.js),",
+          " UX/UI Design (Figma, Adobe XD)"
+        ]
+      },
+      {
+        "id": 1,
+        "period": "2021 – 2023",
+        "title": "Softwareentwicklung-Student",
+        "location": "DCI, Berlin",
+        "details": [
+          "Frontend/Backend-Training"
+        ]
+      },
+      {
+        "id": 2,
+        "period": "2011 – 2015",
+        "title": "Veranstaltungskaufmann-Ausbildung",
+        "location": "Ibis e.V.",
+        "details": [
+          "Projektmanagement & Grafikdesign"
+        ]
+      },
+      {
+        "id": 3,
+        "period": "2000 – 2004",
+        "title": "Technische Ausbildungen",
+        "details": [
+          "Elektroinstallation (Marine Kamerun)"
+        ]
+      }
+    ]
+    },
+      "skillsContent":{
+  "title": "Meine Fähigkeiten",
+  "subtitle": "Lass uns beliebte Fähigkeiten und Erfahrungen entdecken",
+  "description": "Entdecke die wichtigsten Fähigkeiten und Erfahrungen, die ich im Laufe der Zeit durch praktische Projekte und kontinuierliches Lernen aufgebaut habe. Von Design-Tools bis hin zu Web-Technologien zeigt jede Fähigkeit mein Engagement für Qualität und Innovation.",
+  "skillsData": [
+    {
+      "id": 1,
+      "title": "Indesign",
+      "image": "/images/skills/indesign.svg",
+      "progress": "85"
+    },
+    {
+      "id": 2,
+      "title": "CSS",
+      "image": "/images/skills/css.svg",
+      "progress": "75"
+    },
+    {
+      "id": 3,
+      "title": "Javascript",
+      "image": "/images/skills/javascript_1.svg",
+      "progress": "65"
+    },
+    {
+      "id": 4,
+      "title": "HTML",
+      "image": "/images/skills/html.svg",
+      "progress": "80"
+    },
+    {
+      "id": 5,
+      "title": "Tailwind",
+      "image": "/images/skills/tailwind.svg",
+      "progress": "70"
+    },
+    {
+      "id": 6,
+      "title": "React",
+      "image": "/images/skills/react.svg",
+      "progress": "60"
+    },
+    {
+      "id": 7,
+      "title": "Framer",
+      "image": "/images/skills/framer.svg",
+      "progress": "50"
+    },
+    {
+      "id": 8,
+      "title": "WordPress",
+      "image": "/images/skills/wordpress.svg",
+      "progress": "70"
+    },
+    {
+      "id": 9,
+      "title": "PHP",
+      "image": "/images/skills/php.svg",
+      "progress": "50"
+    },
+    {
+      "id": 10,
+      "title": "Figma",
+      "image": "/images/skills/figma.svg",
+      "progress": "60"
+    }
+    
+  ]
+},
+"projects":{
+  "title": "Neueste Arbeiten",
+  "subtitle": "Ich entwerfe und entwickle Dienstleistungen für Kunden jeder Größe und spezialisiere mich auf die Erstellung stilvoller, moderner Websites, Webdienste und Online-Shops."
+,
+  "carouselData": [
+    {
+      "id": 0,
+      "title": "Produktdesign",
+      "categories": "Design",
+      "subtitle": "Design-Projekte von T-Shirt bis Flyer",
+      "description": "Entdecken Sie eine Vielzahl kreativer Lösungen für visuelles Branding und Werbematerialien.",
+      "image": "/images/projects/design/kolibrina_flyer.png",
+      "slug": "/projects/product-design",
+      "projectCategoryData": [
+        {
+          "id": 0,
+          "title": "Kolibrina Flyer",
+          "subtitle": "Designprojekt für ein Konzert-Flyer mit Adobe InDesign und Canva.",
+          "description": "Erstellung ansprechender Flyer, die Aufmerksamkeit erregen und Ihre Botschaft effektiv vermitteln.",
+          "image": "/images/projects/design/flyer_kolibrina.png",
+          "url": "/projects/product-design/:id",
+          "btn": ""
+        },
+        {
+          "id": 1,
+          "title": "T-Shirt Design",
+          "subtitle": "Branding-Design mit Adobe Illustrator und Canva.",
+          "description": "Einzigartige und stilvolle T-Shirt-Designs zur Darstellung Ihrer Markenidentität und Kreativität.",
+          "image": "/images/projects/design/t_shirt.png",
+          "url": "/projects/product-design/:id",
+          "btn": ""
+        },
+        {
+          "id": 2,
+          "title": "Logo Design",
+          "subtitle": "Logo-Design mit Adobe Illustrator und Canva.",
+          "description": "Professionelle Logos, die Ihre Marke sofort erkennbar und unvergesslich machen.",
+          "image": "/images/projects/design/logo_design.png",
+          "url": "/projects/product-design/:id",
+          "btn": ""
+        },
+        {
+          "id": 3,
+          "title": "Diaspo Moya Flyer",
+          "subtitle": "Designprojekt für eine NGO-Flyer mit Adobe InDesign und Canva.",
+          "description": "Professionelle Flyer, die Ihre Botschaft klar und einprägsam vermitteln.",
+          "image": "/images/projects/design/flyer_moya.png",
+          "url": "/projects/product-design/:id",
+          "btn": ""
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "title": "Webanwendungen",
+      "categories": "Webentwicklung",
+      "subtitle": "Design von mobilen Webanwendungen",
+      "description": "Design und Entwicklung responsiver Webanwendungen für eine reibungslose Benutzererfahrung.",
+      "image": "/images/projects/webDev/webDev.png",
+      "slug": "/projects/web-application",
+      "projectCategoryData": [
+        {
+          "id": 0,
+          "title": "KOCHEN Mobile App",
+          "subtitle": "Einseitige Anwendung entwickelt mit React, Framer und Tailwind.",
+          "description": "Optimierte mobile Erlebnisse, die Barrierefreiheit und Benutzerfreundlichkeit gewährleisten.",
+          "image": "/images/projects/webDev/mobile_web.png",
+          "url": "https://gmp-kochen.netlify.app",
+          "btn": "Website besuchen"
+        },
+        {
+          "id": 1,
+          "title": "Desktop Webanwendung",
+          "subtitle": "Prototyp einer Desktop-Webanwendung mit React, Framer und Tailwind.",
+          "description": "Leistungsstarke Webanwendungen mit Fokus auf Performance, Skalierbarkeit und Nutzerbindung.",
+          "image": "/images/projects/webDev/web.png",
+          "url": "https://ise-learning-project.netlify.app",
+          "btn": "Website besuchen"
+        },
+        {
+          "id": 2,
+          "title": "Bodiman Webanwendung",
+          "subtitle": "Einseitige Anwendung mit React, Framer und Tailwind entwickelt.",
+          "description": "Maßgeschneiderte Webanwendungen zur Optimierung von Geschäftsprozessen.",
+          "image": "/images/projects/webDev/e_book.png",
+          "url": "https://bodiman.netlify.app",
+          "btn": "Website besuchen"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Videobearbeitung",
+      "categories": "Digitales Marketing",
+      "subtitle": "Videobearbeitung und Kamera-Setup",
+      "description": "Professionelle Videobearbeitung und -produktion für Marketing und Markenaufbau.",
+      "image": "/images/projects/marketing/marketing.png",
+      "slug": "/projects/video-editing",
+      "projectCategoryData": [
+        {
+          "id": 0,
+          "title": "Kreyenbrück City – Musikvideo",
+          "subtitle": "Kamera-Setup und Videobearbeitung mit Adobe Premiere und Canon 5D3.",
+          "description": "Verwandlung von Rohmaterial in fesselnde Videos, die Ihre Marke erzählen.",
+          "image": "/images/projects/marketing/kreyenbrück.png",
+          "url": "https://www.youtube.com/watch?v=p5D0abyqjrQ",
+          "btn": "Video ansehen"
+        },
+        {
+          "id": 1,
+          "title": "Ouyane – Musiker aus der Elfenbeinküste",
+          "subtitle": "Kamera-Setup und Videobearbeitung mit Sony Vegas Pro und Canon 5D3.",
+          "description": "Professionelles Kamera-Setup für hochwertige Videoaufnahmen.",
+          "image": "/images/projects/marketing/Ouyane.png",
+          "url": "https://www.youtube.com/watch?v=Xd55WInP5tM",
+          "btn": "Video ansehen"
+        },
+        {
+          "id": 2,
+          "title": "Drigo – Musiker aus Benin",
+          "subtitle": "Digitales Marketing, Branding, Videobearbeitung und Kamera-Setup mit Sony Vegas Pro und Sony A7.",
+          "description": "Erstellung digitaler Inhalte zur Steigerung der Online-Sichtbarkeit Ihrer Marke.",
+          "image": "/images/projects/marketing/drigo.png",
+          "url": "https://www.youtube.com/watch?v=r9x1Dc1Lgnc",
+          "btn": "Video ansehen"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "WordPress",
+      "categories": "Frontend & Backend",
+      "subtitle": "Theme- und Plugin-Entwicklung für WordPress",
+      "description": "Individuelle WordPress-Entwicklung für Themes und Plugins – perfekt abgestimmt auf Geschäftsbedürfnisse.",
+      "image": "/images/projects/moya/moya.png",
+      "slug": "/projects/wordpress",
+      "projectCategoryData": [
+        {
+          "id": 0,
+          "title": "Theme-Entwicklung",
+          "subtitle": "Theme-Entwicklung mit dem Oxygen-Editor.",
+          "description": "Individuelles Design und Entwicklung von WordPress-Themes, optimiert für Leistung und Benutzerfreundlichkeit.",
+          "image": "/images/projects/moya/moya.png",
+          "url": "https://diaspomoya.org/",
+          "btn": "Website besuchen"
+        },
+        {
+          "id": 1,
+          "title": "WordPress-Entwicklung",
+          "subtitle": "Theme-Entwicklung mit dem Elementor-Editor.",
+          "description": "Leistungsstarke Plugins zur Erweiterung der Funktionalität Ihrer WordPress-Website.",
+          "image": "/images/projects/moya/kolibrina_web.png",
+          "url": "https://www.kolibrina.de/",
+          "btn": "Website besuchen"
+        },
+        {
+          "id": 2,
+          "title": "Frontend & Backend",
+          "subtitle": "Theme-Entwicklung mit dem WPBakery-Editor.",
+          "description": "Integrierte Frontend- und Backend-Entwicklung für eine nahtlose WordPress-Erfahrung.",
+          "image": "/images/projects/moya/kultiwo_web.png",
+          "url": "https://kultiwo.de",
+          "btn": "Website besuchen"
+        }
+      ]
+    }
+  ]
+},
+
+
+"contact": {
+  "title": "Sei nicht schüchtern und sprich mit mir!", 
+  "sendButton": "Nachricht senden",
+   "mail": "berlioz2001@yahoo.fr",
+  "WhatsApp_title": "WhatsApp-Nachricht senden",
+  "yourMessage": "Ihre Nachricht",
+  "cancel": "Abbrechen",
+  "send": "Senden",
+  "WhatsAppMessage": "Hallo Ngassa, ich möchte mit Ihnen in Kontakt treten.",
+  "WhatsAppButton": "WhatsApp-Nachricht senden"
+},
+"footer": {
+  "title": "© 2023 Ngassa. Alle Rechte vorbehalten."
+}
+
+
+
+
+
+
+}

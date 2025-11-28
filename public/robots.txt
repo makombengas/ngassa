@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /_next/
+Disallow: /api/
+Disallow: /admin/
+Disallow: /_next/data/ 
+Allow: /locales/
+Allow: /*.json$ 
+Sitemap: https://ngassa.de/sitemap.xml
