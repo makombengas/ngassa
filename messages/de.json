@@ -406,6 +406,13 @@
 },
 "footer": {
   "title": "© 2023 Ngassa. Alle Rechte vorbehalten."
+},
+
+"NotFound":{
+  
+  "title": "Seite nicht gefunden!",
+  "description": "Entschuldigung, die von Ihnen gesuchte Seite existiert nicht.",
+  "homeButton": "Zur Startseite"
 }
 
 

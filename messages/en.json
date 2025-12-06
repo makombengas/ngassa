@@ -408,9 +408,14 @@
 },
 "footer":{
   "title": "© 2025 Ngassa - All rights reserved."
+},
+
+"NotFound":{
+  "title": " Page Not Found!",
+  "description": "Sorry, the page you are looking for does not exist.",
+  "homeButton": "Go to Home"
+  
 }
-
-
 
 
 
